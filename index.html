@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary Hoover's LARA Action Plan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Premium Animated Dark Background -->
+    <div class="background-animation">
+        <div class="texture"></div>
+        <div class="law-scale">⚖️</div>
+    </div>
+    <div class="container">
+        <header style="margin-bottom: 5rem;">
+            <h1 class="glow-text">Mary Hoover's LARA Action Plan</h1>
+            <p class="header-desc" style="margin-bottom: 3rem;">Comprehensive resources, interactive guides, and visual
+                plans for Mary's Medicaid Appeal</p>
+            <img src="Mary%20and%20Joe's%20Great%20Medicaid%20Adventure.png"
+                alt="Mary and Joe's Great Medicaid Adventure"
+                style="width: 80%; max-width: 900px; height: auto; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.5); display: block; margin: 0 auto;">
+        </header>
+
+        <!-- PRIMARY RESOURCES -->
+        <section class="primary-resources">
+            <h2>Primary Resources</h2>
+            <div class="primary-grid">
+
+                <div class="card featured-card hover-glow">
+                    <div class="preview-container">
+                        <!-- IFRAME to load first slide of the PDF as a thumbnail view -->
+                        <iframe
+                            src="Mary%20Hoover%20Action%20Plan.pdf#page=1&toolbar=0&navpanes=0&scrollbar=0&view=FitH"
+                            class="pdf-preview" scrolling="no" frameborder="0"></iframe>
+                        <!-- Overlay captures clicks so users hit the button instead of interacting with preview window -->
+                        <div class="preview-overlay"
+                            onclick="window.open('Mary%20Hoover%20Action%20Plan.pdf', '_blank')"></div>
+                    </div>
+                    <div class="featured-card-content">
+                        <div>
+                            <h3>Mary Hoover Action Plan</h3>
+                            <p>The primary slide deck and comprehensive step-by-step action plan.</p>
+                        </div>
+                        <a href="Mary%20Hoover%20Action%20Plan.pdf" target="_blank" class="btn primary-btn">Open Full
+                            Presentation</a>
+                    </div>
+                </div>
+
+                <div class="card featured-card hover-glow">
+                    <div class="video-container primary-video">
+                        <video controls preload="metadata" style="border-radius:0;">
+                            <source src="Demystifying%20LARA%20Decision.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="featured-card-content">
+                        <div>
+                            <h3>Demystifying LARA Decision</h3>
+                            <p>Essential video breakdown explaining the judicial decision and immediate next steps.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MEDICAID APPEAL INFOGRAPHIC -->
+        <section class="infographic-overview">
+            <h2 class="section-title">Tier 2 Medicaid Process Step-by-Step Guide</h2>
+            <img src="Infographic.png" alt="Medicaid Appeal LARA Infographic"
+                style="display: block; width: 115%; max-width: 115%; margin-left: -7.5%; height: auto; box-shadow: 0 25px 50px rgba(0,0,0,0.5); border-radius: 16px; margin-top: 2rem;">
+        </section>
+
+        <!-- INFOGRAPHIC 1: 10-Day Judicial Window -->
+        <section class="infographic-section">
+            <h2>The 10-Day Judicial Window</h2>
+            <p style="color:var(--text-muted); margin-top:-1rem; margin-bottom:2rem;">Mandatory compliance timeline from
+                Judge Norton's March 2, 2026 ruling.</p>
+            <div class="timeline">
+                <div class="timeline-step">
+                    <div class="timeline-icon">📅</div>
+                    <h4>Step 1: Reprocess</h4>
+                    <p>MDHHS must restart the Nov 19, 2025 application.</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-icon">🔍</div>
+                    <h4>Step 2: Evaluate</h4>
+                    <p>The state's Trust & Annuities Unit must review the 1992 Revocable Trust.</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-icon">🛡️</div>
+                    <h4>Step 3: Provide</h4>
+                    <p>Upon passing the asset test, Tier 2 (G2S) coverage is retroactively activated to Nov 1, 2025.</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="timeline-icon">📣</div>
+                    <h4>Step 4: Notify</h4>
+                    <p>A new formal written decision must be issued to Joseph.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- INFOGRAPHIC 2: Spend-Down Formula -->
+        <section class="infographic-section">
+            <h2>How Mary's Deductible Works</h2>
+            <div class="funnel-container">
+                <div class="funnel-step funnel-in">
+                    <h4>Total Net Income (Money In)</h4>
+                    <div class="amount">$3,117.54</div>
+                </div>
+                <div class="funnel-math">−</div>
+                <div class="funnel-step funnel-kept">
+                    <h4>Protected Income (PIL)</h4>
+                    <div class="amount" style="color:var(--safe-color)">$1,325.00</div>
+                    <p style="font-size:0.85rem; color:var(--text-muted)">Kept for Personal Needs</p>
+                </div>
+                <div class="funnel-math">=</div>
+                <div class="funnel-step funnel-out">
+                    <h4>Monthly Deductible</h4>
+                    <div class="amount" style="color:var(--danger-color)">$1,792.54</div>
+                    <p style="font-size:0.85rem; color:var(--text-muted)">The Spend-Down</p>
+                </div>
+
+                <div class="funnel-summary">
+                    <strong>The Reality:</strong> Mary pays $1,792.54 directly to Addington Place each month. Once paid,
+                    Medicaid activates to cover the remaining eligible medical/housing shortfall.
+                </div>
+            </div>
+        </section>
+
+        <!-- INFOGRAPHIC 3: Asset Test Audit -->
+        <section class="infographic-section">
+            <h2>The $9,950 Asset Test Audit</h2>
+            <p style="color:var(--text-muted); margin-top:-1rem; margin-bottom:1rem;">Quick reference guide for
+                determining threats to Mary's asset limit.</p>
+            <div class="matrix-container">
+                <div class="matrix-col">
+                    <div class="matrix-header safe">
+                        <span>✅</span> EXEMPT (Safe)
+                    </div>
+                    <ul class="matrix-list">
+                        <li><span class="icon">🚗</span> 1 Vehicle (Regardless of value)</li>
+                        <li><span class="icon">📜</span> Term Life Insurance (No cash value)</li>
+                        <li><span class="icon">⚰️</span> Irrevocable Prepaid Funeral Contracts</li>
+                    </ul>
+                </div>
+
+                <div class="matrix-col">
+                    <div class="matrix-header danger">
+                        <span>⚠️</span> COUNTABLE (Danger)
+                    </div>
+                    <ul class="matrix-list">
+                        <li><span class="icon">🏦</span> Checking & Savings Accounts</li>
+                        <li><span class="icon">📈</span> The IRA (Generating the $94.91/mo RMD)</li>
+                        <li><span class="icon">📑</span> Whole Life Insurance (If combined face value > $1,500)</li>
+                        <li class="warning-high">
+                            <strong>High Risk: The 1992 Revocable Living Trust</strong>
+                            <span style="font-size:0.9rem">The state views this as an "open vault" where assets inside
+                                are legally available to Mary.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFOGRAPHIC 4: 5-Year Lookback Timeline -->
+        <section class="infographic-section">
+            <h2>The 60-Month Medicaid Lookback Rule</h2>
+            <p style="color:var(--text-muted); margin-top:-1rem; font-weight:600;">The Audit Window: Nov 2020 – Nov 2025
+                (State searches for "Uncompensated Transfers")</p>
+
+            <div class="lookback-timeline">
+                <div class="lookback-step safe">
+                    <h4><span style="color:var(--safe-color)">✅</span> Safe Actions (Allowed)</h4>
+                    <p style="margin-bottom:0.5rem">Moving money inside the Revocable Trust.</p>
+                    <p style="margin-bottom:0.5rem">Paying off Mary's legitimate debts.</p>
+                    <p>Purchasing medical equipment for Mary.</p>
+                </div>
+
+                <div class="lookback-step danger">
+                    <h4><span style="color:var(--danger-color)">⚠️</span> Red Flag Penalties (Avoid)</h4>
+                    <p style="margin-bottom:0.5rem">Gifting large sums of cash.</p>
+                    <p style="margin-bottom:0.5rem">Transferring property deeds for $1.</p>
+                    <p style="margin-bottom:0.5rem">Paying a relative's tuition.</p>
+                    <p>Moving assets out of the trust to a third party.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ADDITIONAL VIDEO GUIDE -->
+        <section class="video-resources">
+            <h2 class="section-title">Additional Video Guide</h2>
+            <div class="card video-card hover-glow" style="max-width: 800px; margin: 0 auto;">
+                <h3 style="text-align: center; margin-bottom: 1.5rem; color: #1E293B; font-weight:700;">Navigating
+                    Mary’s Medicaid Appeal</h3>
+                <div class="video-container">
+                    <video controls preload="metadata">
+                        <source src="Navigating%20Mary%E2%80%99s%20Medicaid%20Appeal%20%26%20Next%20Steps.mp4"
+                            type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <section class="supporting-documents">
+            <h2>Supporting Documents</h2>
+            <div class="document-grid">
+
+                <div class="card doc-card hover-glow">
+                    <div class="doc-card-header">
+                        <div class="card-icon">📋</div>
+                        <h3>Roadmap to Tier 2 MA</h3>
+                    </div>
+                    <p>A Comprehensive Guide for Joseph and Mary Hoover.</p>
+                    <a href="Roadmap%20to%20Tier%202%20MA_%20A%20Comprehensive%20Guide%20for%20Joseph%20and%20Mary%20Hoover.docx"
+                        class="btn outline-btn">Download Word Doc</a>
+                </div>
+
+                <div class="card doc-card hover-glow">
+                    <div class="doc-card-header">
+                        <div class="card-icon">💬</div>
+                        <h3>Gram LARA - Mike_Gemini Chat</h3>
+                    </div>
+                    <p>Transcribed chat documentation regarding LARA.</p>
+                    <a href="Gram%20LARA%20-%20Mike_Gemini%20Chat.docx" class="btn outline-btn">Download Word Doc</a>
+                </div>
+
+                <div class="card doc-card hover-glow">
+                    <div class="doc-card-header">
+                        <div class="card-icon">📝</div>
+                        <h3>Gram Original LARA Doc</h3>
+                    </div>
+                    <p>Original detailed LARA documentation overview.</p>
+                    <a href="Gram%20Original%20LARA%20Doc.pdf" target="_blank" class="btn outline-btn">View PDF</a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Mary Hoover Action Plan. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
